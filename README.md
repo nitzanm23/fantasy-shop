@@ -78,6 +78,7 @@ The home page and product cards follow the kunaal438 e-commerce tutorial credite
 fantasy-shop/
 ├── index.html, product.html, search.html, …   # 15 pages
 ├── manifest.webmanifest  # home screen name, colors, and icons
+├── sitemap.xml           # page list for search engines, linked from the root robots.txt
 ├── assets/
 │   ├── icons/            # favicon, home screen icons, icon sprite, flags, UI icons
 │   ├── images/           # photos grouped by page, social preview image
