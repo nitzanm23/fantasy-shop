@@ -62,7 +62,7 @@
     let hasFocus = false;
     let userTookControl = false;
 
-    // Single source of truth: (re)start the interval only while every condition allows it.
+    /** Single source of truth: (re)start the interval only while every condition allows it. */
     function syncAutoScroll() {
       window.clearInterval(timer);
       const canRun =
@@ -78,6 +78,7 @@
         );
     }
 
+    /** After a manual click or touch, auto-scroll stops for good. */
     function takeControl() {
       userTookControl = true;
       syncAutoScroll();
