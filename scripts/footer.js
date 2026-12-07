@@ -70,8 +70,8 @@
               src="./assets/logos/logo.svg"
               class="footer__brand-image u-shadow-black"
               alt="Fantasy Shop"
-              width="389"
-              height="158"
+              width="778"
+              height="315"
               draggable="false"
               loading="lazy"
             />

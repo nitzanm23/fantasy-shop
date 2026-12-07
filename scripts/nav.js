@@ -34,8 +34,8 @@
           <img
             src="./assets/logos/logo.svg"
             alt=""
-            width="389"
-            height="158"
+            width="778"
+            height="315"
             draggable="false"
             class="navbar__logo"
           />

@@ -70,7 +70,9 @@
   padding: var(--space-12);
 }
 
+/* Content-box: the logo's ratio sizes the image itself, and the padding below adds to it. */
 .footer__brand-image {
+  box-sizing: content-box;
   width: 50%;
   margin: auto;
 }
