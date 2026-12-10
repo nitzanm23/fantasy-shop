@@ -124,7 +124,7 @@ Every push and pull request runs [`ci.yml`](.github/workflows/ci.yml): `html-val
 
 ### Testing
 
-Checked in Chrome on all 15 pages at five widths (360–1440px), including keyboard-only navigation, reduced motion, and JavaScript disabled. Results: no console errors or layout overflow, 0 axe-core violations at desktop and mobile widths, and a Lighthouse Accessibility score of 100 on the four pages CI checks.
+Checked in Chrome on all 15 pages at five widths (360-1440px), including keyboard-only navigation, reduced motion, and JavaScript disabled. Results: no console errors or layout overflow, 0 axe-core violations at desktop and mobile widths, and a Lighthouse Accessibility score of 100 on the four pages CI checks.
 
 ---
 
@@ -168,7 +168,7 @@ Checked in Chrome on all 15 pages at five widths (360–1440px), including keybo
 ## 🙏 Credits & License
 
 - **Tutorial:** [How to make an e-commerce website with HTML, CSS and JS](https://dev.to/kunaal438/how-to-make-an-e-commerce-website-with-html-css-and-js-3aon) by kunaal438 (Modern Web).
-- **Photos & videos:** From the original project files; their sources are not documented. The product page photos show a real brand's football kit, and the brand names on the site are fictional.
+- **Photos & videos:** From the original project files. Their sources are not documented. The product page photos show a real brand's football kit, and the brand names on the site are fictional.
 - **Libraries & fonts:** Fredoka (OFL 1.1), Font Awesome Free icons (CC BY 4.0), and flag-icons (MIT). License files are in `vendor/`.
 - **License:** My own code is released under the [MIT License](LICENSE). Third-party assets above keep their own terms.
 

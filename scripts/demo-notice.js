@@ -2,7 +2,7 @@
  * Fantasy Shop: "demo only" notice.
  *
  * Cart, wishlist, social login, language switching, and similar features have no backend in
- * this portfolio demo. Their controls carry `data-demo="<feature>"`; clicking one shows a short
+ * this portfolio demo. Their controls carry `data-demo="<feature>"`. Clicking one shows a short
  * message instead of silently doing nothing. One delegated listener covers every page, including
  * the navbar and footer that nav.js and footer.js render later.
  */

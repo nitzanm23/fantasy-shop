@@ -20,7 +20,7 @@
    */
   function setPlaying(video, button, shouldPlay) {
     if (shouldPlay) {
-      // play() can be refused (e.g. data-saver modes); the poster then stays, which is fine.
+      // play() can be refused (e.g. data-saver modes). The poster then stays, which is fine.
       video.play().catch(() => {});
     } else {
       video.pause();

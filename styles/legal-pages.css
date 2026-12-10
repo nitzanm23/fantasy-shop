@@ -1,7 +1,7 @@
 /**
  * Fantasy Shop: privacy, terms, cookies, and security pages.
  *
- * Loaded by the four legal pages. They share one layout; only the hero background image is set
+ * Loaded by the four legal pages. They share one layout. Only the hero background image is set
  * per page.
  */
 
@@ -23,7 +23,7 @@
 }
 
 /* ========== LEGAL CONTENT ========== */
-/* Marks the policy text as sample content; the store is fictional. */
+/* Marks the policy text as sample content. The store is fictional. */
 .legal-section__notice {
   max-width: 720px;
   margin: 0 auto var(--space-6);

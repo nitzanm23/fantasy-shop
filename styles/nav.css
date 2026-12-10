@@ -2,7 +2,7 @@
  * Fantasy Shop: shared navbar.
  *
  * Styles the markup that scripts/nav.js renders on every page. The desktop dropdowns open on
- * hover for mouse users and through the `.is-open` class for click and keyboard; the mobile
+ * hover for mouse users and through the `.is-open` class for click and keyboard. The mobile
  * menu uses `visibility` so its links leave the tab order when it is closed.
  */
 
@@ -297,7 +297,7 @@
   background: var(--gradient-surface-top);
   box-shadow: var(--shadow-card);
   opacity: 0;
-  /* `visibility` keeps the closed menu out of the tab order; opacity alone would not. */
+  /* `visibility` keeps the closed menu out of the tab order. Opacity alone would not. */
   visibility: hidden;
   transform: translateY(-12px);
   transition:

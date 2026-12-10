@@ -29,7 +29,7 @@
   }
 
   // --- Size Selector ---
-  /** The visible labels are styled; the radio inputs stay the source of truth. */
+  /** The visible labels are styled. The radio inputs stay the source of truth. */
   function syncSizeLabels() {
     sizeInputs.forEach((input) => {
       document
